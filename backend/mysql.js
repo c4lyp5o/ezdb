@@ -10,6 +10,9 @@ export async function connectMySQL(opts) {
 		supportBigNumbers: true,
 		bigNumberStrings: true,
 		dateStrings: true,
+		// mysql2 >=3.26 refuses to fetch the server's RSA key over a non-TLS link by
+		// default; MySQL 8's caching_sha2_password needs it when TLS is not used.
+		allowPublicKeyRetrieval: true,
 	});
 }
 export async function listTables(c) {

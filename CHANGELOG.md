@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-06
+
+### Changed
+- Dependencies updated to their latest releases, with Biome 2.6.10 as the linter.
+- MySQL connections set `allowPublicKeyRetrieval`, which mysql2 3.26 no longer enables by default; MySQL 8 servers using `caching_sha2_password` without TLS need it to sign in.
+
 ## [1.0.1] - 2026-11-22
 
 ### Changed
