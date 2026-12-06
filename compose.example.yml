@@ -1,0 +1,21 @@
+# ezdb with Docker Compose. Copy this file, then start it:
+#
+#   cp compose.example.yml compose.yml
+#   docker compose up -d
+#
+# It works behind any reverse proxy (Traefik, Caddy, nginx, a cloud load
+# balancer) or none: point the proxy at port 8080. README, "Run behind a
+# reverse proxy", covers HTTPS and client IPs.
+services:
+  ezdb:
+    image: ghcr.io/c4lyp5o/ezdb:latest
+    restart: unless-stopped
+    ports:
+      # Loopback only: put a proxy with its own access control in front before
+      # opening it wider. ezdb connects to your databases.
+      - "127.0.0.1:8080:8080"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./ezdb-data:/data
