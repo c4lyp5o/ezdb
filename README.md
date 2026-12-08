@@ -1,8 +1,8 @@
 # ezdb
 
-**v1.0.2 · MIT**
+**v1.0.3 · MIT**
 
-[GitHub repository](https://github.com/c4lyp5o/ezdb) (public, MIT). Version 1.0.2 is pushed to master; no version tag or GitHub Release has been published.
+[GitHub repository](https://github.com/c4lyp5o/ezdb) (public, MIT). Version 1.0.3 is pushed to master; no version tag or GitHub Release has been published.
 
 A quiet, dark-first ez-series workspace built with Bun, Elysia, React, Vite and Tailwind 4. Version metadata lives in package.json and appears in the footer. The footer links to the GitHub repository.
 
@@ -17,6 +17,32 @@ Requires Bun 1.4.4 and an existing PostgreSQL, MySQL, MariaDB or MongoDB server,
     bun run start
 
 Open http://127.0.0.1:8080. Defaults to loopback; EZDB_HOST and EZDB_PORT override the listener. Frontend development: run the backend separately and use bun run dev (Vite, port 5173).
+
+
+## Run with Docker Compose
+
+1. Copy the example compose file:
+
+   ```bash
+   cp compose.example.yml compose.yml
+   ```
+
+2. Start it:
+
+   ```bash
+   docker compose up -d
+   ```
+
+You should see ezdb at http://127.0.0.1:8080. Its data lives in `./ezdb-data`; back that folder up.
+
+The example publishes the port on loopback only. Open it wider only behind a proxy with its own access control.
+
+## Run behind a reverse proxy
+
+ezdb works behind any reverse proxy (Traefik, Caddy, nginx, a cloud load balancer) or none. Point the proxy at port 8080 of the container.
+
+- **HTTPS**: serve ezdb over HTTPS. You type database passwords into it.
+- **Client IP**: nothing to set. ezdb does not use the client address.
 
 ## Features
 
