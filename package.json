@@ -1,6 +1,6 @@
 {
 	"name": "ezdb",
-	"version": "1.0.3",
+	"version": "1.0.4",
 	"license": "MIT",
 	"description": "Private, self-hosted PostgreSQL and MongoDB browser",
 	"module": "index.ts",
@@ -16,24 +16,24 @@
 		"lint:fix": "biome check --write ."
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.10",
+		"@biomejs/biome": "2.6.12",
 		"@tailwindcss/cli": "^4.3.5",
 		"@tailwindcss/vite": "^4.3.5",
 		"@types/bun": "^1.4.5",
-		"@vitejs/plugin-react": "^6.3.1",
+		"@vitejs/plugin-react": "^6.4.0",
 		"tailwindcss": "^4.3.5",
-		"vite": "^8.4.1"
+		"vite": "^8.4.6"
 	},
 	"peerDependencies": {
-		"typescript": "^7.0.2"
+		"typescript": "^7.1.2"
 	},
 	"dependencies": {
-		"@fontsource-variable/public-sans": "^5.3.0",
-		"bson": "^7.3.4",
+		"@fontsource-variable/public-sans": "^5.3.1",
+		"bson": "^8.0.0",
 		"deadslog": "^2.0.0",
-		"elysia": "^1.4.32",
-		"mongodb": "^7.10.0",
-		"mysql2": "^3.26.1",
+		"elysia": "^1.4.34",
+		"mongodb": "^8.0.0",
+		"mysql2": "^3.27.0",
 		"pg": "^8.23.1",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1"
