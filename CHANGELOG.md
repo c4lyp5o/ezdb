@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Changed
+- Dependencies updated, including mongodb and bson 8.
+
 ## [1.0.3] - 2026-12-08
 
 ### Changed
